@@ -1,2 +1,24 @@
 import numpy as np
+A = np.array ([[4, 8],
+               [9, 5],
+               [6, 3]])
 
+B = np.array ([[4, 7, 9],
+               [8, 6, 3]])
+
+print("matriks A")
+print (A)
+print("/matriks B")
+print (B)
+
+def matriks_multiplication(A, B):
+  if A.shape[1] == B.shape[0]:
+      result_multiplication = np.dot(A, B)
+      print("\nHasil perkalian matriks A dan B:")
+      print(result_multiplication)
+      return result_multiplication
+  else:
+    print("Jumlah kolom matriks A harus sama dengan jumlah baris B.")
+    return "Jumlah kolom matriks A harus sama dengan jumlah baris B."
+
+matriks_multiplication(A, B) 
